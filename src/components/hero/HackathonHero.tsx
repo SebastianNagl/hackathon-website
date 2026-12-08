@@ -84,15 +84,15 @@ export function HackathonHero({scrollTo}: Props) {
 
       {/* ── Content ── */}
       <div className={'relative z-10 w-full max-w-[1000px] mx-auto px-8 ' +
-        'md:px-16 pt-40 pb-20 lg:pb-24'}>
+        'md:px-16 pt-40 pb-16 lg:pb-20'}>
 
-        <p className={'text-blue-7 text-text-l md:text-head-s font-medium ' +
+        <p className={'text-blue-7 text-text-l md:text-head-s font-semi-bold ' +
           'uppercase tracking-widest mb-4'}>
           Rückblick · August 2026
         </p>
         <h1 className={'text-white font-bold leading-[1.05] mb-6'}>
           <span className={'text-4xl sm:text-5xl md:text-7xl'}>Legal </span>
-          <span className={'font-pen font-normal text-red-9 align-baseline ' +
+          <span className={'font-pen font-normal text-red-10 align-baseline ' +
             'text-6xl sm:text-7xl md:text-[6.5rem] leading-none'}>
             loves
           </span>{' '}
@@ -125,7 +125,7 @@ export function HackathonHero({scrollTo}: Props) {
         <Link
           to={'/recap/2026'}
           className={'inline-flex items-center gap-2 bg-white text-blue-12 ' +
-            'font-bold px-8 py-3 rounded text-head-s shadow-lg ' +
+            'font-bold px-8 py-3 rounded-full text-head-s shadow-lg ' +
             'hover:opacity-90 transition-opacity'}
         >
           Zum Recap 2026 →

@@ -32,7 +32,7 @@ const cards: Card[] = [
 // LandingAbout – what the LLT Hackathon is, as three principles.
 export function LandingAbout() {
   return (
-    <LandingSection id={'about-page'} eyebrow={'Der Hackathon'}>
+    <LandingSection id={'about-page'} eyebrow={'Der Hackathon'} tone={'sky'}>
       <h2 className={'text-3xl md:text-5xl font-bold leading-tight mb-12'}>
         Von und für Studierende.
       </h2>
@@ -40,15 +40,15 @@ export function LandingAbout() {
       <div className={'grid gap-5 md:grid-cols-3'}>
         {cards.map((c) => (
           <div key={c.num}
-            className={'bg-white/[0.04] border border-white/10 rounded-lg ' +
-              'p-6 flex flex-col gap-3'}>
-            <div className={'text-red-9 font-bold text-2xl leading-none'}>
+            className={'bg-white rounded-2xl shadow-sm p-6 flex flex-col ' +
+              'gap-3'}>
+            <div className={'text-blue-11 font-bold text-2xl leading-none'}>
               {c.num}
             </div>
-            <div className={'text-text-l font-semi-bold text-white'}>
+            <div className={'text-text-l font-semi-bold text-blue-12'}>
               {c.title}
             </div>
-            <p className={'text-text-m text-blue-4 leading-relaxed'}>
+            <p className={'text-text-m text-grey-11 leading-relaxed'}>
               {c.text}
             </p>
           </div>
