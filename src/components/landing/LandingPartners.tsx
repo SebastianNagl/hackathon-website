@@ -123,7 +123,7 @@ const chip = (l: Logo, key: number, opts: {wide?: boolean; small?: boolean} = {}
 
 const groupHeading = (text: string) => (
   <h3 className={'text-text-s font-semi-bold uppercase tracking-[0.16em] ' +
-    'text-blue-7 mb-5'}>
+    'text-blue-11 mb-5'}>
     {text}
   </h3>
 );
@@ -132,7 +132,8 @@ const groupHeading = (text: string) => (
 // legal-tech network.
 export function LandingPartners() {
   return (
-    <LandingSection id={'partners-page'} eyebrow={'Partner & Förderer'}>
+    <LandingSection id={'partners-page'} eyebrow={'Partner & Förderer'}
+      tone={'sky'}>
       <h2 className={'text-3xl md:text-5xl font-bold leading-tight mb-12'}>
         Getragen von einem starken Netzwerk.
       </h2>

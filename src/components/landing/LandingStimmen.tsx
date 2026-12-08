@@ -124,19 +124,19 @@ export function LandingStimmen() {
         {quotes.map((q, i) => (
           <SwiperSlide key={i}>
             <figure className={'max-w-[760px] mx-auto text-center px-8 pb-12'}>
-              <div className={'text-red-9 text-6xl font-bold leading-none ' +
+              <div className={'text-blue-9 text-6xl font-bold leading-none ' +
                 'mb-2 select-none'}>
                 &ldquo;
               </div>
               <blockquote className={'text-text-l md:text-head-s italic ' +
-                'text-white leading-relaxed'}>
+                'text-blue-12 leading-relaxed'}>
                 {q.text}
               </blockquote>
               <figcaption className={'flex flex-col items-center gap-3 mt-8'}>
                 <img src={q.img} alt={q.name}
                   className={'w-20 h-20 md:w-24 md:h-24 rounded-full ' +
-                    'object-cover border-2 border-white/20'} />
-                <span className={'text-text-m font-semi-bold text-blue-4'}>
+                    'object-cover border-2 border-blue-4'} />
+                <span className={'text-text-m font-semi-bold text-grey-11'}>
                   {q.name}
                 </span>
               </figcaption>
